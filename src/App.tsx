@@ -37,7 +37,7 @@ function App() {
 
   return (
     <div className="flex flex-col items-center justify-center min-h-svh space-y-10 bg-teal-50">
-      <h1 className="font-bold text-4xl text-stone-900">
+      <h1 className="font-bold md:text-4xl text-3xl text-stone-900 text-center">
         CRUD Operations with React.tsx
       </h1>
 
